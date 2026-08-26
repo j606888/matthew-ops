@@ -1,0 +1,8 @@
+# Nested projects are their own independent git repos — never track their contents here.
+/matthew-api/
+/matthew-next/
+
+# Local-only noise
+.DS_Store
+production.log
+.claude/settings.local.json
