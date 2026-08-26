@@ -12,6 +12,6 @@ mboth() {
   local d
   for d in matthew-api matthew-next; do
     echo "── $d ──"
-    git -C "$root/$d" "$@"
+    git -C "$root/$d" --no-pager "$@"
   done
 }
