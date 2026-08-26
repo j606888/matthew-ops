@@ -6,8 +6,11 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Structure
 
-`~/projects/matthew` is a plain directory, **not** a git repository. It holds two
-independent projects, each with its own git remote and its own `CLAUDE.md`:
+`~/projects/matthew` is itself a small git repo (`matthew-ops`,
+github.com/j606888/matthew-ops) that tracks only this file, the root-level scripts
+below, and `.claude/`. It holds two independent projects, each with its own git
+remote, its own git history, and its own `CLAUDE.md` — both are gitignored here,
+not nested inside this repo:
 
 | Project | Stack | Authority for that project |
 |---|---|---|
@@ -19,8 +22,10 @@ does not repeat what those two cover, and they are more detailed and better
 maintained. Detailed per-feature docs live in `matthew-api/docs/`; read the relevant
 one before touching a feature.
 
-Commit in each repo separately. There is no root-level commit, and this file itself
-is not version controlled.
+Commit in each repo separately — `matthew-api`, `matthew-next`, and this root
+`matthew-ops` repo each have their own history and remote. There is no single
+commit that spans projects; a change to scripts/docs here is a separate commit
+from whatever it orchestrates in the other two.
 
 ---
 
@@ -50,6 +55,13 @@ localStorage and auto-refreshes; the API decodes the token in
 
 **Deploy rhythm**: staging first, confirm it looks right, then production. Do not
 deploy production on your own initiative — that call is the user's.
+
+**Cross-repo helpers**: `scripts/mboth.sh` (sourced from `~/.zshrc`) runs any git
+command against both `matthew-api` and `matthew-next` at once, e.g.
+`mboth status -sb` or `mboth branch`. `matthew.code-workspace` opens both projects
+side by side in VS Code so their git state is visible together. Both deploy
+scripts append the commit actually deployed on each side to `DEPLOYS.md` after a
+successful run, so you can look up what was live together on a given date.
 
 Production is read-safe to inspect (`./prod-run.sh < script.rb`, or `prod-console.sh`
 for an interactive session), but any script that writes must be dry-run first and
