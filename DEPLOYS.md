@@ -28,3 +28,15 @@ given date.
 - matthew-api: unknown
 - matthew-next: 4c4a132e698e9a2a1f50aae6061537aae4383d9b
 
+## 2026-08-31 15:50 — staging — dingding
+- matthew-api: unknown
+- matthew-next: 2fdce6f58089f72b8ae0ed8f6a57e68c85919aab
+
+## 2026-08-31 15:58 — production — dingding
+- matthew-api: unknown
+- matthew-next: 3736955b4c9bf895e5a67e08141fbf650696bb8f
+
+## 2026-09-14 10:09 — staging — dingding
+- matthew-api: unknown
+- matthew-next: 2fdce6f58089f72b8ae0ed8f6a57e68c85919aab
+
