@@ -22,6 +22,13 @@ does not repeat what those two cover, and they are more detailed and better
 maintained. Detailed per-feature docs live in `matthew-api/docs/`; read the relevant
 one before touching a feature.
 
+**Domain language and decisions live in `matthew-api/`, for both projects.**
+`matthew-api/GLOSSARY.md` holds the canonical terms (e.g. 公司總表, 聯絡人總表, 清單)
+and `matthew-api/docs/adr/` holds the hard-to-reverse architecture decisions. Read
+both before designing or changing a feature, even when working only in
+`matthew-next/` or from this root folder; use the glossary's terms and avoid the
+ones it lists under _Avoid_. (Files are created on first use — absent means none yet.)
+
 Commit in each repo separately — `matthew-api`, `matthew-next`, and this root
 `matthew-ops` repo each have their own history and remote. There is no single
 commit that spans projects; a change to scripts/docs here is a separate commit
@@ -36,6 +43,13 @@ frontend's API clients (the axios instance and the RTK Query base) convert
 automatically in both directions, so never hand-convert keys on either side — write
 snake_case in Rails serializers and camelCase in JS. The `multipart/form-data`
 exception is documented in `matthew-next/CLAUDE.md`.
+
+**Never show the vendor name "Snov" to customers in the UI.** Any text a
+customer can see in the user-facing app (locales, JSX text, toasts, placeholders,
+error/hint copy) must not mention Snov — say "資料庫" / "系統" / "API" instead. API
+responses, URLs, field names, and enum values like `snov_prospect` are tolerated;
+do not rename the API contract to hide it (that was tried and reverted). Admin
+pages and code comments are not customer-facing and may keep the name.
 
 Auth is JWT Bearer. The frontend keeps `accessToken` / `refreshToken` in
 localStorage and auto-refreshes; the API decodes the token in
