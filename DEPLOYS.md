@@ -118,3 +118,80 @@ given date.
 - matthew-api: 104c3fd43828ca261e6e2357387ffa460911bdb6
 - matthew-next: 888c6c39898abdeada0a457e6bea61d59d234cfd
 
+## 2026-11-06 12:29 — staging — dingding
+- matthew-api: 9659616e92c967f11cb9cbe9886bc0421b785c2b (deployed in the earlier run that aborted on the frontend build)
+- matthew-next: c97921717a3b6df4b0c3a01ee969242fc8652871
+
+## 2026-11-06 14:12 — staging — dingding
+- matthew-api: unknown
+- matthew-next: c828c7ea56f2d8a4163d41b5bee70a12b2eb8631
+
+## 2026-11-06 16:15 — staging — dingding
+- matthew-api: adb9d1e07345f2b69893f3c7859199e33734ae6a
+- matthew-next: eedd9264aa1ed75cefbaafefa6940f1377f53b72
+
+## 2026-11-06 16:26 — staging — dingding
+- matthew-api: cfe8768cb442619842dfd601acd5caca297dc047
+
+## 2026-11-06 17:16 — staging — dingding
+- matthew-next: 73c36f109fef7c62eae1aea1426c5c8bbb8b2c2f
+
+## 2026-11-06 17:49 — staging — dingding
+- matthew-api: unknown
+- matthew-next: e2c26d5b0a927575a9f1f5e4e5352e91974c2b5f
+
+## 2026-11-06 17:56 — staging — dingding
+- matthew-next: 27edb8f2763b8954ca6080a8028933380c4493a0
+
+## 2026-11-06 18:31 — staging — dingding
+- matthew-api: unknown
+- matthew-next: 49d4287d68079620f19fa1a7ea3b47aee9e2bd3f
+
+## 2026-11-06 18:58 — staging — dingding
+- matthew-next: b75f7eaccf68b1c86054c842061aeaa9d1481a25
+
+## 2026-11-06 19:10 — staging — dingding
+- matthew-next: b159658b8235391ff1301c7606b05aee0204eee6
+
+## 2026-11-06 23:20 — staging — dingding
+- matthew-next: cbed5c6ce5ba05d03ffb68e90f321cc324d846ad
+
+## 2026-11-07 00:58 — staging — dingding
+- matthew-next: 8086c1733bdb05dfcf219e42f1dc5e307cc8b03d
+
+## 2026-11-07 01:27 — staging — dingding
+- matthew-api: unknown
+- matthew-next: 8b129db18bc400012058851d76d55fdaf0af59df
+
+## 2026-11-09 17:52 — staging — dingding
+- matthew-next: ba042b8cd485f24ff09eef48d6e7004ca932cab2
+
+## 2026-11-10 14:15 — staging — dingding
+- matthew-next: a0b50cd575605d3702fea39a2619d755216b2708
+
+## 2026-11-10 16:20 — staging — dingding
+- matthew-api: cc6d9608a5730da4fec94eef8421eac6f1876786
+- matthew-next: 2d840ed7053693d7aedebf8cf2c7c895f46c7fe1
+
+## 2026-11-16 22:04 — production — dingding
+- matthew-api: 6b4aaceb8e360fb2391e946aec451befa8a375aa
+- matthew-next: d91072b6834e96edee1f5674404b032d3c95c00f
+
+## 2026-11-25 15:35 — production — dingding
+- matthew-api: 90299ee7da6f9b6188298e9d9e800b7c770cb412
+
+## 2026-11-27 17:12 — staging — dingding
+- matthew-api: 252b4c36699d10c684e77ca178ddadcb0d79882b
+- matthew-next: 0ed10798b0d8f2718904c9f5efbffd89b40510ce
+
+## 2026-11-27 19:33 — staging — dingding
+- matthew-api: 1655fd9cccb4dd01f8d35b9f82c825eab3c70441
+- matthew-next: 2992bbd257e61aeea1bbe03013547d6cf7f8c330
+
+## 2026-11-28 02:03 — staging — dingding
+- matthew-api: f912c77c9288766e1b7d3e985e2e156c4c866c20
+- matthew-next: 6f6a75737858b8d2c1d2f5b69aa1a3140797c613
+
+## 2026-11-28 14:28 — staging — dingding
+- matthew-next: be7ba1e70c505fb9fbd3a4b9752065d942a361ee
+
