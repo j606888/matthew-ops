@@ -195,3 +195,12 @@ given date.
 ## 2026-11-28 14:28 — staging — dingding
 - matthew-next: be7ba1e70c505fb9fbd3a4b9752065d942a361ee
 
+## 2026-12-02 13:17 — production — dingding
+- matthew-api: unknown (dev deployed by mistake; code rolled back to 90299ee and dev migrations reverted the same day)
+
+## 2026-12-08 16:04 — production — dingding
+- matthew-api: 08f3199c947b479c409b17c888f6eb3484ca14b0
+
+## 2026-12-08 16:10 — production — dingding
+- matthew-api: e53949b4eff76162293849fe64651c0c607cfd65
+
