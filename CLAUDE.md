@@ -57,6 +57,26 @@ localStorage and auto-refreshes; the API decodes the token in
 
 ---
 
+## New requirements go into PayMeLa first
+
+Every new feature request from the client (業主) gets a **需求** in PayMeLa before any
+code is written — that is where the user quotes, tracks, and shares it with the client.
+The 案子 is「Matthew 馬太網路 / Eagle Trade AI」:
+https://pay-me-la.vercel.app/w/dingding/p/cmw4oclsp000108jp5ia5iofa
+(PayMeLa has no API; use the web UI through Claude in Chrome).
+
+- Create it from the meeting (討論) it came out of, via「從這次討論建立需求」, so the two are linked.
+- Leave it as **草稿** (only the user sees it). Sharing with the client and pricing
+  (子項目金額) are the user's call — leave amounts as 還不確定.
+- Description: 背景, 最低需求, 這次不做, 待業主確認, and links to any Artifact
+  (設計稿, 說明頁) made for it. Write for the client: no table/column names or other
+  internals — those go in memory or `matthew-api/docs/plans/`.
+- When the discussion moves on (decisions made, new design), update the same 需求 rather
+  than opening a new one. **Do not start implementing until the user says the client
+  has confirmed it.**
+
+---
+
 ## Root-level scripts
 
 | Script | Purpose |
@@ -69,6 +89,16 @@ localStorage and auto-refreshes; the API decodes the token in
 
 **Deploy rhythm**: staging first, confirm it looks right, then production. Do not
 deploy production on your own initiative — that call is the user's.
+
+**Branching — hotfix vs. dev**:
+- **Hotfixes (bug fixes for what is live) branch from `main`**, not from `dev`. Bring
+  the fix back to `dev` afterwards with a cherry-pick, never by merging `main` → `dev`.
+- **`dev` holds features the user actually intends to ship.** Never merge `dev` →
+  `main` (or deploy anything that includes unreleased `dev` work to production) until
+  the user explicitly says it is confirmed to go live. A hotfix request is *not* that
+  confirmation.
+- Why: once a session shipped unconfirmed `dev` features to production by accident,
+  and the user had to restore the database / roll migrations back.
 
 **Cross-repo helpers**: `scripts/mboth.sh` (sourced from `~/.zshrc`) runs any git
 command against both `matthew-api` and `matthew-next` at once, e.g.
