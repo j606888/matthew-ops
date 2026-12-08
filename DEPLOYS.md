@@ -207,3 +207,7 @@ given date.
 ## 2026-12-08 17:05 — production — dingding
 - matthew-api: 1c1028f920d7bb33b976b98109c0f2c4b21e3939
 
+## 2026-12-08 17:30 — production — dingding
+- matthew-api: e5c5212caf18bae1b706e7762499384b52566efb
+- matthew-next: b446f5a66d79ccf6a0a4081e9eb68587dcb906a3
+
