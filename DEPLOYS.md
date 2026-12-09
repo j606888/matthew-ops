@@ -229,3 +229,7 @@ given date.
 - matthew-api: 7af05632ad78cda192468e8268de7214134ba434 (deployed 18:37, migrations + CustomerService::Migrate 480 users / 0 FAIL)
 - matthew-next: e6a37e9c86e22aafb463e30538cbe446910d635c
 
+## 2026-12-09 19:47 — production — dingding
+- matthew-api: d751c47c9a438a8c3f46b59e7ff2db78c7fe0a64
+- matthew-next: 88874d848e0b2c60b26103ff56a6ae58f6ae74a8
+
